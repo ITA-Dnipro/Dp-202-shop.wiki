@@ -1,5 +1,5 @@
 # **# Spring 1 - Total SP 71**
-## (10 days)
+## (10 days, 9 Stories)
 
 * Alla - 12 SP
 * Nastya - 18 SP
