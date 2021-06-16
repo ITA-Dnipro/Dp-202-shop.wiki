@@ -14,3 +14,5 @@ See sources at this [repository](https://github.com/ITA-Dnipro/Dp-202-shop).
 ## Admin Routes
 ![](https://github.com/CurlyAnastasi/DP-202-shop-endpoints/blob/main/Admin.png)
 
+![](https://github.com/CurlyAnastasi/DP-202-shop-endpoints/blob/main/Admin_2.png)
+
