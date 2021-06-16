@@ -1,1 +1,1 @@
-[DB Scheme]()
+![](https://github.com/CurlyAnastasi/DP-202-shop-endpoints/blob/main/DB.png)
