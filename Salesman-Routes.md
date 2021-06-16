@@ -1,0 +1,27 @@
+## api/user/add
+Route to add new product in DB. Method: POST.
+
+### Process:
+* the system checks that user is registered and his role is salesman
+* user passes required information about new product (vendor_code, product_name, manufacture, category, unit, amount, price, salesman_login, deleted) and optional information (ingredients, img, createdAt, updatedAt) in body field. 
+* system validates data
+* if data is valid, product is added to the list of all products in DB
+* salesman gets message about successfully added product
+
+## api/user/orders
+Route to get information about own orders. Method: GET.
+
+### Process:
+* the system checks that user is registered and his role is salesman
+* system gets all the orders of salesman with such id (which we can take from res.locals.user)
+* salesman gets message with information about orders
+* if there are no orders, salesman gets message: 'You have no orders at the moment'
+
+## api/user/products
+Route to get information about own products. Method: GET.
+
+### Process:
+* the system checks that user is registered and his role is salesman
+* system gets all the orders of salesman with such id (which we can take from res.locals.user)
+* salesman gets message with information about products
+* if there are no products, salesman gets message: 'You have no products at the moment'
