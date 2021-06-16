@@ -3,4 +3,4 @@
 * Every user who wants to enter the system should log in by entering Login and Password
 * The system checks if the user is already registered by login and compare user's password with password from DB
 * If not, system returns an error
-* If user is registered, the user gets unique token.
+* If user is registered, then user gets unique token.
