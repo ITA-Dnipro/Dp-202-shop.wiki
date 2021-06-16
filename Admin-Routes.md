@@ -5,7 +5,8 @@ Route to get all produtcs. Method: GET
 * the system checks that user is registered and his role is admin
 * admin get all inforamtion about all products
 
-## api/admin/products/:id. Method: GET
+## api/admin/products/:id
+Route to get one product by id: GET
 
 ### Procces:
 * the system checks that user is registered and his role is admin
