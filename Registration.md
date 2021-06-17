@@ -8,5 +8,5 @@ If all fields are valid:
 2. Then it changes the password user entered to hash.
 3. Successfully registered user will be added to the list of users with client role by default.
 
-# Salesman registration 
+## Salesman registration 
 ###  Process
