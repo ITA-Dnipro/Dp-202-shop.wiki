@@ -9,3 +9,4 @@ If all fields are valid:
 3. Successfully registered user will be added to the list of users with client role by default.
 
 ### Salesman registration 
+## Process
